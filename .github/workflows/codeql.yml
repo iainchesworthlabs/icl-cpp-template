@@ -14,7 +14,7 @@ jobs:
       security-events: write
       contents: read
       issues: write
-    uses: iainchesworthlabs/icl-common-infra/.github/workflows/codeql.yml@7298129e789aab3e34c523aace5c699dc24e0001 # v0.1.25
+    uses: iainchesworthlabs/icl-common-infra/.github/workflows/codeql.yml@89f16aeb04005ec4dd6a0117f8aab87ce5352bda # v0.1.36
     with:
       runner: '["ubuntu-26.04"]'
       languages: >-
