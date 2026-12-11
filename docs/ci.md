@@ -21,6 +21,10 @@ text check rejects it in the merge queue. Close the Dependabot pull request and 
 The Plan job reads `.github/ci/plan.json`. A change to documentation only builds nothing. A path
 the plan does not recognise builds everything.
 
+The CodeQL build runs with CMake's C++ module scan off, which the shared `codeql.yml` sets, because CodeQL skips
+every file compiled with the flags the scan adds and the run still passes. The log of the `Analyze (cpp)` job says
+how much was read: `CodeQL scanned N out of M C++ files`.
+
 ## Required checks
 
 Two jobs defined in `ci.yml` are the required checks: **CI Status** and **Scan dependency diff**.
