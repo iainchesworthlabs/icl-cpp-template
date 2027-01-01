@@ -49,6 +49,7 @@ if(ICL_TEMPLATE_BUILD_TESTS)
     include(Catch)
 endif()
 
+add_subdirectory(libs/profiling)
 add_subdirectory(libs/core)
 
 if(ICL_TEMPLATE_BUILD_CLI)

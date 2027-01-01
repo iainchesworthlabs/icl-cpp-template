@@ -71,6 +71,7 @@ def rewrite_description(kebab: str, repo: str, description: str) -> None:
         "| [Building](building.md) | Prerequisites, shared roots, presets |\n"
         "| [Architecture](architecture.md) | Layout, platform sources, naming |\n"
         "| [Testing](testing.md) | Test kinds, labels, coverage floors |\n"
+        "| [Profiling](profiling.md) | The Tracy profiler in every build, and its switch |\n"
         "| [Continuous integration](ci.md) | What runs when, required checks |\n"
         "| [Releasing](releasing.md) | Changelog, tags, signing, publishing |\n", encoding="utf-8")
     (ROOT / "README.md").write_text(

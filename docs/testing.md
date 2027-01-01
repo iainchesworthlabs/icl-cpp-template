@@ -11,6 +11,9 @@ flaky tests stay visible. A phase that matches no tests fails, unless the phase 
 | unit | `libs/*/tests` | `test_parse.cpp` |
 | integration | `apps/*/tests` | `cli.greets` runs the executable |
 
+The tests of `apps/cli` set `ICL_TEMPLATE_PROFILE`, because a Debug build starts the profiler by itself and many programs at
+once would compete for its port. Do the same for a new test that runs a program.
+
 ## Coverage
 
 `linux-coverage` builds with instrumentation. CI runs gcovr and `coverage_gate.py` against

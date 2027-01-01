@@ -12,6 +12,7 @@ The code is small on purpose so the structure is easy to see.
 | [Building](building.md) | Prerequisites, shared roots, presets |
 | [Architecture](architecture.md) | Layout, platform sources, naming |
 | [Testing](testing.md) | Test kinds, labels, coverage floors |
+| [Profiling](profiling.md) | The Tracy profiler in every build, and its switch |
 | [Continuous integration](ci.md) | What runs when, required checks |
 | [Releasing](releasing.md) | Changelog, tags, signing, publishing |
 | [Starting a project](new-project.md) | Instantiate and configure a new repository |

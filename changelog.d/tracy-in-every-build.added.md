@@ -1,0 +1,1 @@
+**Every build for a computer has the Tracy profiler.** A Debug build starts it. A release build has it too, off until the person uses `--profile` or `ICL_TEMPLATE_PROFILE=1`, and then only the same computer can connect (`docs/profiling.md`).

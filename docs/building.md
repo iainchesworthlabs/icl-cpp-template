@@ -34,8 +34,8 @@ ctest --preset linux-debug
 
 | Preset | Purpose |
 |---|---|
-| `linux-debug` | Debug with Tracy available (feature `profiling`) |
-| `linux-release` | Optimised build |
+| `linux-debug` | Debug; the Tracy profiler starts with the program ([Profiling](profiling.md)) |
+| `linux-release` | Optimised build; the Tracy profiler is in it and off until asked for |
 | `linux-asan-ubsan` | AddressSanitizer and UndefinedBehaviorSanitizer |
 | `linux-tsan` | ThreadSanitizer |
 | `linux-coverage` | Instrumented build for gcovr |
