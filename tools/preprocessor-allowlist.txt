@@ -1,0 +1,1 @@
+libs/profiling/*/icl_template/profiling/zones.hpp  # the profiling macro: a Tracy zone needs a static source location made at the line it measures, which only a macro can make

@@ -21,7 +21,7 @@ target_include_directories(icl_template_core
         "$<BUILD_INTERFACE:${CMAKE_CURRENT_BINARY_DIR}/generated>")
 target_compile_features(icl_template_core PUBLIC cxx_std_23)
 target_link_libraries(icl_template_core
-    PRIVATE icl::warnings icl::hardening icl::tracy icl::coverage)
+    PRIVATE icl_template::profiling icl::warnings icl::hardening icl::coverage)
 
 if(ICL_TEMPLATE_BUILD_TESTS)
     add_subdirectory(tests)

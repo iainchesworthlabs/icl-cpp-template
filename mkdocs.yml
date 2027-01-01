@@ -13,6 +13,7 @@ nav:
   - Building: building.md
   - Architecture: architecture.md
   - Testing: testing.md
+  - Profiling: profiling.md
   - Continuous integration: ci.md
   - Releasing: releasing.md
   - Starting a project: new-project.md

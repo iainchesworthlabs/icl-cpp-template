@@ -6,9 +6,11 @@ libs/core/            library: public headers, sources, tests
   src/
     platform/<os>/    one directory per platform, chosen by CMake
   tests/
+libs/profiling/       the Tracy zones and the switch that starts the profiler, or empty ones (profiling.md)
 apps/cli/             command-line application and its integration tests
 apps/ios/             iPhone and iPad application: a one-screen UIKit sample and its packaging
   packaging/          Info.plist.in, asset catalogue (icon, launch colour), verify_app.sh
+cmake/ports/tracy/    the Tracy client, built to start only on request
 cmake/icl/            vendored CMake modules from icl-common-infra (do not edit)
 tools/                project scripts, baselines and coverage floors
 ```
